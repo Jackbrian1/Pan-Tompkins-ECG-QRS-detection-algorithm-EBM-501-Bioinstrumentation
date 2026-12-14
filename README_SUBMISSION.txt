@@ -1,4 +1,26 @@
-EBM 501 WEEK 8 — GROUP C SUBMISSION
+EBM 501 WEEK 8 - Pan_Tompkins ECG QRS Detection
+
+Overview
+This project implements the Pan–Tompkins algorithm for detecting QRS complexes and R-peaks in electrocardiogram (ECG) signals.
+
+The implementation explores ECG signal preprocessing, feature extraction, adaptive thresholding and performance evaluation against reference heartbeat annotations.
+
+The project was developed as part of a biomedical engineering bioinstrumentation assignment
+Signal Processing Pipeline
+
+Band-pass filtering (5–15 Hz).
+
+Signal differentiation.
+
+Squaring.
+
+Moving-window integration.
+
+Adaptive thresholding.
+
+Refractory-period blanking (200 ms).
+
+R-peak localisation.
 
 Files:
 - pan_tompkins_groupC.py: completed baseline detector (threshold fraction 0.25).
@@ -21,3 +43,4 @@ Run modified detector:
   python pan_tompkins_modified.py record_B.csv annotations_B.csv
 
 The scripts print TP, FP, FN, sensitivity, PPV, false alarms/hour, and both reconciliation checks. Add --plot filename.png to save the first false-detection plot.
+
